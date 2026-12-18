@@ -37,6 +37,7 @@ const headerHTML = `
                     <li><a href="shoes.html" class="hub-nav-link">Luxe Footwear</a></li>
                     <li><a href="watches.html" class="hub-nav-link">Timepieces</a></li>
                     <li><a href="discover.html" class="hub-nav-link">Style Guides</a></li>
+                    <li><a href="blog.html" class="hub-nav-link">Journal</a></li>
                     <li><a href="sale.html" class="hub-nav-link hub-sale">Private Archive</a></li>
                 </ul>
             </nav>
@@ -60,6 +61,7 @@ const headerHTML = `
                 <a href="shoes.html" class="hub-mobile-link">Luxe Footwear</a>
                 <a href="watches.html" class="hub-mobile-link">Timepieces</a>
                 <a href="discover.html" class="hub-mobile-link">Style Guides</a>
+                <a href="blog.html" class="hub-mobile-link">Journal</a>
                 <a href="sale.html" class="hub-mobile-link hub-sale">Private Archive</a>
             </nav>
             <div class="hub-mobile-footer">

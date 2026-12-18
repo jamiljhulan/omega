@@ -57,6 +57,7 @@ const footerHTML = `
                         <li><a href="oakland.html">Oakland, CA</a></li>
                         <li><a href="bay-area.html">San Francisco Bay Area</a></li>
                         <li><a href="riverside.html">Riverside, CA</a></li>
+                        <li><a href="blog.html">Style Journal</a></li>
                     </ul>
                 </div>
 
