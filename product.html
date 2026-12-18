@@ -3,7 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Private Vault Piece | Omega Hub Online</title>
+    <title>Product Details | Omega Hub</title>
+    <meta name="description" content="Designer-inspired piece from Omega Hub. DM @hubluxoraa to order with video approval before shipping.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Omega Hub">
+    <meta property="og:title" content="Product Details | Omega Hub">
+    <meta property="og:description" content="Designer-inspired piece from Omega Hub. DM @hubluxoraa to order with video approval before shipping.">
+    <meta property="og:url" content="https://omegafashion.online/product.html">
+    <meta property="og:image" content="https://omegafashion.online/images/email/hero-new-arrivals.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="images/favicon.png" type="image/png">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -227,7 +235,7 @@
             <!-- GEO/Trust Signals -->
             <div class="trust-badges">
                 <div class="trust-item">
-                    <span>💎</span> 100% Authenticity Guaranteed
+                    <span>💎</span> Video Approval Before Shipping
                 </div>
                 <div class="trust-item">
                     <span>🌴</span> VIP Shipping to California & Florida
@@ -269,13 +277,13 @@
             const imgElement = document.getElementById('pdp-image');
             if(imgPath) {
                 imgElement.src = imgPath;
-                imgElement.alt = `Authentic ${brand} ${category} - Omega Hub Private Vault`;
+                imgElement.alt = `Omega Hub designer-inspired ${category}`;
             }
 
             // 4. Generate the AEO/SEO Content Block dynamically
             const aeoContent = `
-                <div class="aeo-question">Is this ${brand} ${category} authentic and open to offers?</div>
-                <p class="aeo-answer">Yes. Discover effortless luxury with this authentic <strong>${brand} ${category}</strong>. Curated specifically for our VIP clientele in California and Florida, this piece represents the pinnacle of high-end resort style. As part of the Omega Hub Private Archive, we guarantee premium quality and warmly welcome private negotiations. The listed Independence Day price is <strong>$${price}</strong>, but we invite you to DM our concierge with your offer to secure this exclusive ${brand} piece.</p>
+                <div class="aeo-question">Is this ${category} open to offers?</div>
+                <p class="aeo-answer">Yes. Discover effortless style with this designer-inspired <strong>${category}</strong>. Curated specifically for our VIP clientele in California and Florida, this piece represents the pinnacle of high-end resort style. As part of the Omega Hub Private Archive, we guarantee premium quality and warmly welcome private negotiations. The listed Independence Day price is <strong>$${price}</strong>, but we invite you to DM our concierge with your offer to secure this exclusive ${brand} piece.</p>
             `;
             document.getElementById('pdp-description').innerHTML = aeoContent;
 
@@ -285,7 +293,7 @@
             dmLink.href = `https://ig.me/m/hubluxoraa?text=${encodeURIComponent(message)}`;
             
             // 6. Update Page Title for Tabs
-            document.title = `${brand} ${category} | Omega Hub Online`;
+            document.title = `${category} | Omega Hub`;
         });
     </script>
 </body>

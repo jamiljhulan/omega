@@ -52,11 +52,20 @@ const footerHTML = `
                 </div>
 
                 <div class="hub-footer-col">
+                    <h3 class="hub-footer-heading">We Deliver To</h3>
+                    <ul class="hub-footer-links">
+                        <li><a href="oakland.html">Oakland, CA</a></li>
+                        <li><a href="bay-area.html">San Francisco Bay Area</a></li>
+                        <li><a href="riverside.html">Riverside, CA</a></li>
+                    </ul>
+                </div>
+
+                <div class="hub-footer-col">
                     <h3 class="hub-footer-heading">The Inner Circle</h3>
                     <ul class="hub-footer-links">
                         <li><a href="https://instagram.com/hubluxoraa" target="_blank">Instagram (@hubluxoraa)</a></li>
                         <li><a href="https://vimeo.com/omegafashiononline">Videos</a></li>
-                        <li><a href="mailto:hello@omegahubonline@gmail.com">omegahubonline@gmail.com</a></li>
+                        <li><a href="mailto:hello@omegafashion.online">hello@omegafashion.online</a></li>
                     </ul>
                 </div>
 
@@ -65,7 +74,7 @@ const footerHTML = `
 
         <div class="hub-footer-bottom">
             <div class="hub-footer-bottom-inner">
-                <p class="hub-copyright">&copy; <span id="hub-year"></span> Omega Hub Online. All Rights Reserved.</p>
+                <p class="hub-copyright">&copy; <span id="hub-year"></span> Omega Hub Online. All Rights Reserved. Omega Hub sells designer-inspired pieces and is not affiliated with any designer brand.</p>
                 <div class="hub-legal-links">
                     <a href="privacy-policy.html">Privacy Policy</a>
                     <a href="terms-of-service.html">Terms of Service</a>
@@ -161,7 +170,7 @@ const footerHTML = `
 
         .hub-footer-grid {
             display: grid;
-            grid-template-columns: 2fr 1fr 1fr 1fr;
+            grid-template-columns: 2fr 1fr 1fr 1fr 1fr;
             gap: 60px;
         }
 

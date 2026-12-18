@@ -117,7 +117,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         <button class="modal-close">&times;</button>
                         <div class="modal-grid">
                             <div class="modal-img-col">
-                                <img src="${imgSrc}" alt="${title}">
+                                <img src="${imgSrc}" alt="Omega Hub designer-inspired piece">
                             </div>
                             <div class="modal-info-col">
                                 <h2>${title}</h2>
