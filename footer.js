@@ -5,6 +5,22 @@ const footerHTML = `
     <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 
     <footer class="hub-global-footer" itemscope itemtype="https://schema.org/WPFooter">
+
+        <div class="hub-newsletter" id="newsletter">
+            <div class="hub-newsletter-inner">
+                <h2 class="hub-newsletter-title">Join the Omega Hub List</h2>
+                <p class="hub-newsletter-sub">New arrivals and subscriber-only offers, straight to your inbox. No spam, unsubscribe anytime.</p>
+                <form class="hub-newsletter-form" method="POST" action="https://53adb30d.sibforms.com/serve/MUIFAHsUqO6iIeLnwRz9E0okZv-N0lTq98esabXVi8Trh1FY0JEsYgqGDt4b_Kr9oQ2jfX7feNhIdw1q8LzHm6bnI0DcyxbRfhOpSb7DjOEC4oNyf9Ggp6skHRzIL0FDIP_nU88kD0LIpnbu-xUQi2OfrXBXsAkwQ_471CKw0-g0cB4OAhpRqg5_xLDo-BFyWEY8tNGn7gEivWDGSA==" target="hub-nl-frame" onsubmit="setTimeout(function(){document.getElementById('hub-nl-msg').style.display='block';},400);">
+                    <input type="email" name="EMAIL" placeholder="Your email address" required aria-label="Email address" autocomplete="email">
+                    <input type="text" name="email_address_check" value="" style="display:none" tabindex="-1" autocomplete="off">
+                    <input type="hidden" name="locale" value="en">
+                    <button type="submit">Subscribe</button>
+                </form>
+                <p class="hub-newsletter-msg" id="hub-nl-msg" style="display:none">Almost done! Check your inbox and click the confirmation link.</p>
+                <iframe name="hub-nl-frame" title="Newsletter signup" style="display:none" aria-hidden="true"></iframe>
+            </div>
+        </div>
+
         
         <div class="hub-footer-banner">
             <div class="hub-footer-banner-content">
@@ -85,6 +101,16 @@ const footerHTML = `
     </footer>
 
     <style>
+        .hub-newsletter { background:#F7F1EA; padding:60px 5%; text-align:center; }
+        .hub-newsletter-inner { max-width:620px; margin:0 auto; }
+        .hub-newsletter-title { font-family:'Playfair Display',serif; font-size:2rem; margin:0 0 10px; color:#0A0A0A; }
+        .hub-newsletter-sub { color:#555; margin:0 0 22px; font-size:1rem; }
+        .hub-newsletter-form { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
+        .hub-newsletter-form input[type=email] { flex:1 1 260px; padding:15px 16px; border:1px solid #CFC6BA; font-size:1rem; background:#fff; }
+        .hub-newsletter-form button { padding:15px 30px; background:#0A0A0A; color:#fff; border:0; letter-spacing:2px; text-transform:uppercase; font-size:.85rem; cursor:pointer; }
+        .hub-newsletter-form button:hover { background:#FF0055; }
+        .hub-newsletter-msg { color:#0A0A0A; margin-top:15px; font-weight:600; }
+
         /* --- CSS Variables --- */
         :root {
             --hub-black: #000000;
