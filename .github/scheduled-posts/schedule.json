@@ -94,5 +94,85 @@
     "description": "Ready to refresh your bag for spring? Discover the spring 2027 bag colors that suit California's sunny weather, plus how to style them with your everyday wardrobe.",
     "image": "images/email/tote-sand.jpg",
     "published": false
+  },
+  {
+    "slug": "blog-designer-inspired-handbags-california-buying-guide",
+    "date": "2026-12-29",
+    "title": "Designer-Inspired Handbags in California: The Complete Buying Guide",
+    "description": "Shopping for designer-inspired handbags in California? Learn which styles to start with, what to check before you buy, and how delivery works to Oakland, the Bay Area and Riverside.",
+    "image": "images/email/hero-new-arrivals.jpg",
+    "published": true
+  },
+  {
+    "slug": "blog-best-crossbody-bags-oakland",
+    "date": "2026-12-29",
+    "title": "The Best Crossbody Bags for Oakland Women",
+    "description": "Looking for crossbody bags in Oakland? Here are the best crossbody styles for Oakland life, from BART commutes to First Fridays, plus tips on size, strap and color.",
+    "image": "images/email/crossbody-noir.jpg",
+    "published": true
+  },
+  {
+    "slug": "blog-handbags-riverside-ca-guide",
+    "date": "2026-12-29",
+    "title": "Handbags in Riverside, CA: A Local Guide to the Right Bag",
+    "description": "Shopping for handbags in Riverside, CA? Find the best bag styles for Inland Empire weather, work and weekends, and how to get designer-inspired handbags delivered in Riverside.",
+    "image": "images/email/tote-olive.jpg",
+    "published": true
+  },
+  {
+    "slug": "blog-handbags-san-jose-work-and-weekend",
+    "date": "2026-12-29",
+    "title": "Handbags for San Jose Women: Work, Weekend and Night Out",
+    "description": "The best handbags for San Jose women: laptop-friendly totes for tech offices, crossbody bags for weekends and small bags for Santana Row nights. Delivered across the South Bay.",
+    "image": "images/email/tote-sand.jpg",
+    "published": true
+  },
+  {
+    "slug": "blog-how-to-style-a-black-handbag",
+    "date": "2026-12-29",
+    "title": "How to Style a Black Handbag: 8 Outfit Ideas",
+    "description": "Black handbag outfit ideas for work, weekends and nights out. Learn how to style a black handbag with jeans, dresses, neutrals and bold colors.",
+    "image": "images/email/crossbody-noir.jpg",
+    "published": true
+  },
+  {
+    "slug": "blog-temecula-wine-tasting-outfit-and-bag",
+    "date": "2026-12-29",
+    "title": "What to Wear Wine Tasting in Temecula: Outfit and Bag Guide",
+    "description": "Planning a Temecula wine tasting day? Here is what to wear, which shoes handle vineyard paths, and the best bag to carry from tasting room to tasting room.",
+    "image": "images/email/topbag-blush.jpg",
+    "published": true
+  },
+  {
+    "slug": "blog-best-travel-tote-for-women-oak-sfo-ont",
+    "date": "2026-12-29",
+    "title": "The Best Travel Tote Bag for Women Flying From OAK, SFO or Ontario",
+    "description": "Find the best travel tote bag for women flying from Oakland, San Francisco or Ontario airports. What size to buy, what to pack and how to stay organized on the plane.",
+    "image": "images/email/tote-sand.jpg",
+    "published": true
+  },
+  {
+    "slug": "blog-wedding-guest-clutch-guide",
+    "date": "2026-12-29",
+    "title": "Wedding Guest Clutch Guide: How to Choose the Perfect Bag",
+    "description": "How to choose a wedding guest clutch: the right size, colors that match your outfit, and the best evening bags for vineyard, beach and ballroom weddings in California.",
+    "image": "images/email/heel-rouge.jpg",
+    "published": true
+  },
+  {
+    "slug": "blog-gold-watch-for-women-style-guide",
+    "date": "2026-12-29",
+    "title": "Gold Watch for Women: How to Choose and Style It",
+    "description": "Thinking about a gold watch for women? Learn how to choose the right size and band, and how to style a gold watch for work, weekends and evenings.",
+    "image": "images/email/watch-ivory.jpg",
+    "published": true
+  },
+  {
+    "slug": "blog-mini-bag-guide",
+    "date": "2026-12-29",
+    "title": "The Mini Bag Guide: What Fits, How to Wear It and When",
+    "description": "Is a mini bag practical? Learn what fits in a mini bag, how to wear one crossbody or by hand, and the best occasions for a mini bag in California.",
+    "image": "images/email/topbag-blush.jpg",
+    "published": true
   }
 ]
