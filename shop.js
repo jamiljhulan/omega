@@ -106,6 +106,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 
                 // Extract data from the clicked card
                 const imgSrc = card.querySelector('img').src;
+                const imgAlt = (card.querySelector('img').getAttribute('alt') || 'Designer-inspired piece by Omega Hub').replace(/"/g, '&quot;');
                 const title = card.querySelector('.shop-card-title').textContent;
                 const desc = card.querySelector('.shop-card-desc').textContent;
                 const originalPrice = card.querySelector('.price-original') ? card.querySelector('.price-original').textContent : '';
@@ -117,7 +118,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         <button class="modal-close">&times;</button>
                         <div class="modal-grid">
                             <div class="modal-img-col">
-                                <img src="${imgSrc}" alt="Omega Hub designer-inspired piece">
+                                <img src="${imgSrc}" alt="${imgAlt}">
                             </div>
                             <div class="modal-info-col">
                                 <h2>${title}</h2>

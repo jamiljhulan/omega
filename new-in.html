@@ -29,7 +29,7 @@
       "description": "Exclusive collection of designer handbags, shoes, and luxury timepieces available via VIP Instagram DM.",
       "audience": {
         "@type": "Audience",
-        "audienceType": "Luxury Fashion Buyers in California and Florida"
+        "audienceType": "Women fashion shoppers in California and across the USA"
       }
     }
     </script>
@@ -117,19 +117,6 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "CollectionPage",
-      "@id": "https://omegafashion.online/new-in.html#page",
-      "url": "https://omegafashion.online/new-in.html",
-      "name": "New Arrivals: Bags, Shoes & Watches",
-      "description": "The latest designer-inspired handbags, shoes and watches at Omega Hub, with video approval before shipping to Oakland, the Bay Area, Riverside and all of California.",
-      "isPartOf": {
-        "@id": "https://omegafashion.online/#website"
-      },
-      "about": {
-        "@id": "https://omegafashion.online/#store"
-      }
-    },
-    {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {
@@ -171,11 +158,11 @@
 
     <!-- Hero Section -->
     <section class="new-in-hero">
-        <img src="images/BAGS/Fendi/Bag-Fendi-73.jpg" alt="Omega Hub designer-inspired handbag">
+        <img src="images/BAGS/Fendi/Bag-Fendi-73.jpg" alt="New designer-inspired handbags and accessories at Omega Hub">
         <div class="hero-content">
-            <span class="hero-tag">Limited Vault Edition</span>
-            <h1 class="hero-title">The Vault</h1>
-            <p class="hero-subtitle">1,200+ highly-coveted luxury pieces. Exclusive Halloween pricing active through October 31st.</p>
+            <span class="hero-tag">Just Arrived</span>
+            <h1 class="hero-title">New Arrivals</h1>
+            <p class="hero-subtitle">The latest designer-inspired bags, shoes, watches and accessories, delivered to Los Angeles, the Bay Area, Riverside and all of California.</p>
         </div>
     </section>
 
@@ -195,14 +182,14 @@
 
     <div id="footer-placeholder"></div>
 
-    <script src="header.js?v=20261229"></script>
-    <script src="footer.js?v=20261229"></script>
+    <script src="header.js?v=20261230"></script>
+    <script src="footer.js?v=20261230"></script>
 
     <script>
         document.addEventListener("DOMContentLoaded", () => {
             // Popup logic
             const popupOverlay = document.getElementById('promo-popup');
-            setTimeout(() => popupOverlay.classList.add('active'), 1500);
+            /* Seasonal popup disabled (Halloween offer ended) */
             const closePopup = (e) => { if(e) e.preventDefault(); popupOverlay.classList.remove('active'); };
             document.getElementById('close-popup').addEventListener('click', closePopup);
             document.getElementById('start-shopping-btn').addEventListener('click', closePopup);
@@ -1242,9 +1229,9 @@ images/WATCHES/Cartier/Watches-cartier14.jpg
                     const originalPrice = Math.floor(Math.random() * (1200 - 400 + 1)) + 400;
                     const salePrice = Math.floor(originalPrice * 0.60);
                     
-                    // Badge updated to Halloween Theme
+                    // Badge
                     const badgeText = (globalIndex % 6 === 0) 
-                        ? '<span class="shop-badge badge-exclusive">HALLOWEEN DROP</span>' 
+                        ? '<span class="shop-badge badge-exclusive">JUST IN</span>' 
                         : '<span class="shop-badge">40% OFF</span>';
                     
                     const altText = `Omega Hub designer-inspired ${categoryRaw}`;
@@ -1256,7 +1243,7 @@ images/WATCHES/Cartier/Watches-cartier14.jpg
                         <div class="shop-card">
                             <a href="${productUrl}" class="shop-card-image">
                                 ${badgeText}
-                                <img src="${imageSrc}" alt="Omega Hub designer-inspired fashion piece" loading="lazy">
+                                <img src="${imageSrc}" alt="Designer-inspired ${categoryRaw.toLowerCase()} by Omega Hub" loading="lazy">
                             </a>
                             <div class="shop-card-content">
                                 <span class="shop-card-brand">${brandRaw}</span>

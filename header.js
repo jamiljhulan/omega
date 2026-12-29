@@ -50,6 +50,7 @@ const headerHTML = `
                 ${OH_LINKS.map(([h, t, c]) => `<a href="${h}" class="oh-dlink ${c || ""}">${t}</a>`).join("")}
             </nav>
             <div class="oh-dfoot">
+                <a href="contact.html" class="oh-dlink-sm">Contact us</a>
                 <div class="oh-cities">We deliver to <a href="oakland.html">Oakland</a> &middot; <a href="bay-area.html">Bay Area</a> &middot; <a href="riverside.html">Riverside</a></div>
                 <a href="${OH_IG}" target="_blank" rel="noopener" class="oh-dm oh-dm-lg">${OH_IG_ICON}<span>DM @hubluxoraa</span></a>
             </div>
@@ -114,6 +115,7 @@ const headerHTML = `
         .oh-dfoot { display: flex; flex-direction: column; gap: 18px; margin-top: 28px;
             font: 500 .8rem/1.6 'Inter', sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #666; }
         .oh-dfoot a:not(.oh-dm) { color: #666; text-decoration: none; }
+        .oh-dlink-sm { color: var(--oh-ink) !important; font-weight: 600; }
         .oh-dm-lg { justify-content: center; padding: 16px 24px; font-size: .8rem; }
 
         @media (max-width: 1180px) { .oh-nav ul { gap: 20px; } .oh-link { letter-spacing: .12em; } }

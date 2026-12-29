@@ -25,7 +25,7 @@ const footerHTML = `
         <div class="hub-footer-banner">
             <div class="hub-footer-banner-content">
                 <h2 class="hub-banner-title">Effortless style. <span class="hub-text-pink">Order by DM.</span></h2>
-                <p class="hub-banner-sub">Skip the waitlist. Contact our styling concierge via Instagram DM for private orders, Miami and LA exclusive drops, and white-glove service.</p>
+                <p class="hub-banner-sub">Skip the waitlist. Contact our styling concierge via Instagram DM for private orders, new drops and personal styling help.</p>
                 <a href="https://ig.me/m/hubluxoraa" target="_blank" class="hub-banner-btn" aria-label="DM our VIP styling concierge on Instagram">
                     <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
                         <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
@@ -42,7 +42,7 @@ const footerHTML = `
                 
                 <div class="hub-footer-col hub-col-brand">
                     <a href="/index.html" class="hub-footer-logo" aria-label="Omega Hub home"><svg viewBox="0 0 100 100" width="40" height="40" aria-hidden="true" style="vertical-align:middle;margin-right:12px"><rect width="100" height="100" rx="22" fill="#1A1A1A"/><circle cx="50" cy="50" r="38" fill="none" stroke="#C9A45C" stroke-width="1.6" opacity=".55"/><path d="M31 72h12c-9.5-4.6-15-13.4-15-23.6C28 35.6 37.8 26 50 26s22 9.6 22 22.4c0 10.2-5.5 19-15 23.6h12" fill="none" stroke="#D9B66A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>OMEGA HUB</a>
-                    <p class="hub-footer-bio">Omega Hub is the premier online destination curating the ultimate aesthetic for the coastal elite. Delivering premium designer bags, resort wear, and statement accessories directly to women in California, Florida, and across the US.</p>
+                    <p class="hub-footer-bio">Omega Hub is the premier online destination curating the ultimate aesthetic for the coastal elite. Delivering premium designer bags, resort wear, and statement accessories directly to women across California, from Los Angeles, San Diego and Orange County to San Francisco, San Jose and Sacramento, and across the US.</p>
                     <p class="hub-trust-badge">Complimentary expedited shipping across California</p>
                 </div>
 
@@ -64,6 +64,7 @@ const footerHTML = `
                         <li><a href="returns.html">Returns & Exchanges</a></li>
                         <li><a href="track-order.html">Track Your Order</a></li>
                         <li><a href="faqs.html">Luxury Service FAQs</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
                     </ul>
                 </div>
 
@@ -73,6 +74,7 @@ const footerHTML = `
                         <li><a href="oakland.html">Oakland, CA</a></li>
                         <li><a href="bay-area.html">San Francisco Bay Area</a></li>
                         <li><a href="riverside.html">Riverside, CA</a></li>
+                        <li><a href="contact.html">Los Angeles, San Diego &amp; all of California</a></li>
                         <li><a href="blog.html">Style Journal</a></li>
                     </ul>
                 </div>
