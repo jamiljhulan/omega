@@ -54,6 +54,11 @@ const footerHTML = `
                         <li><a href="shoes.html">Luxe Footwear</a></li>
                         <li><a href="watches.html">Fine Timepieces</a></li>
                         <li><a href="sale.html">Private Archive</a></li>
+                        <li><a href="sunglasses.html">Sunglasses</a></li>
+                        <li><a href="belts.html">Belts</a></li>
+                        <li><a href="wallets.html">Wallets</a></li>
+                        <li><a href="jewelry.html">Jewelry</a></li>
+                        <li><a href="clothing.html">Clothing</a></li>
                     </ul>
                 </div>
 
