@@ -78,6 +78,17 @@ if published:
         f.write(blog)
     with open(sitemap_path, "w", encoding="utf-8") as f:
         f.write(sitemap)
+    llms_path = os.path.join(ROOT, "llms.txt")
+    if os.path.exists(llms_path):
+        with open(llms_path, encoding="utf-8") as f:
+            llms = f.read()
+        for post in schedule:
+            if post["slug"] in published:
+                line = f"- [{post['title']}]({SITE}/{post['slug']}.html): {post['description']}"
+                if line not in llms:
+                    llms = llms.replace("\n\n## Optional", f"\n{line}\n\n## Optional", 1)
+        with open(llms_path, "w", encoding="utf-8") as f:
+            f.write(llms)
     with open(SCHED_FILE, "w", encoding="utf-8") as f:
         json.dump(schedule, f, indent=2, ensure_ascii=False)
         f.write("\n")

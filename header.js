@@ -1,284 +1,188 @@
-// 1. Store the HTML and CSS in a variable
+// Omega Hub global header (injected into #header-placeholder on every page)
+const OH_IG = "https://ig.me/m/hubluxoraa";
+const OH_MARK = `<svg class="oh-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect width="100" height="100" rx="22" fill="#0B0B0B"/><circle cx="50" cy="50" r="38" fill="none" stroke="#C9A45C" stroke-width="1.6" opacity=".55"/><path d="M31 72h12c-9.5-4.6-15-13.4-15-23.6C28 35.6 37.8 26 50 26s22 9.6 22 22.4c0 10.2-5.5 19-15 23.6h12" fill="none" stroke="#D9B66A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const OH_IG_ICON = `<svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>`;
+const OH_LINKS = [
+    ["new-in.html", "New In"],
+    ["bags.html", "Bags"],
+    ["shoes.html", "Shoes"],
+    ["watches.html", "Watches"],
+    ["discover.html", "Collections"],
+    ["blog.html", "Journal"],
+    ["sale.html", "Sale", "oh-sale"],
+];
+
 const headerHTML = `
-    <link rel="icon" href="images/favicon.png" type="image/png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <header class="hub-global-header" itemscope itemtype="https://schema.org/WPHeader">
-        
-        <div class="hub-marquee-container">
-            <div class="hub-marquee">
-                <span>✨ COMPLIMENTARY VIP SHIPPING TO CALIFORNIA & FLORIDA</span>
-                <span>🌴 NEW: THE MIAMI RESORT EDIT HAS ARRIVED</span>
-                <span>💎 DM @hubluxoraa FOR PRIVATE ORDERS</span>
-                <span>✨ COMPLIMENTARY VIP SHIPPING TO CALIFORNIA & FLORIDA</span>
-                <span>🌴 NEW: THE MIAMI RESORT EDIT HAS ARRIVED</span>
-                <span>💎 DM @hubluxoraa FOR PRIVATE ORDERS</span>
-            </div>
+    <header class="oh-header">
+        <div class="oh-topbar" role="note">
+            <p class="oh-msg is-on">Complimentary expedited shipping across California</p>
+            <p class="oh-msg">An HD video of your exact piece before it ships</p>
+            <p class="oh-msg">DM <a href="${OH_IG}" target="_blank" rel="noopener">@hubluxoraa</a> to order</p>
         </div>
 
-        <div class="hub-nav-wrapper">
-            
-            <button class="hub-mobile-toggle" aria-label="Open Mobile Menu" aria-expanded="false">
-                <span class="hub-bar"></span>
-                <span class="hub-bar"></span>
-                <span class="hub-bar"></span>
+        <div class="oh-bar">
+            <button class="oh-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="oh-drawer">
+                <span></span><span></span><span></span>
             </button>
 
-            <a href="index.html" class="hub-brand" aria-label="Omega Hub - Luxury Fashion & Resort Wear for CA and FL">
-                OMEGA HUB
+            <a href="index.html" class="oh-brand" aria-label="Omega Hub home">
+                ${OH_MARK}
+                <span class="oh-word">OMEGA HUB</span>
             </a>
 
-            <nav class="hub-desktop-nav" aria-label="Luxury Fashion Collections">
-                <ul class="hub-nav-list">
-                    <li><a href="new-in.html" class="hub-nav-link hub-highlight">The Resort Edit</a></li>
-                    <li><a href="bags.html" class="hub-nav-link">Designer Bags</a></li>
-                    <li><a href="shoes.html" class="hub-nav-link">Luxe Footwear</a></li>
-                    <li><a href="watches.html" class="hub-nav-link">Timepieces</a></li>
-                    <li><a href="discover.html" class="hub-nav-link">Style Guides</a></li>
-                    <li><a href="blog.html" class="hub-nav-link">Journal</a></li>
-                    <li><a href="sale.html" class="hub-nav-link hub-sale">Private Archive</a></li>
+            <nav class="oh-nav" aria-label="Main">
+                <ul>
+                    ${OH_LINKS.map(([h, t, c]) => `<li><a href="${h}" class="oh-link ${c || ""}">${t}</a></li>`).join("")}
                 </ul>
             </nav>
 
-            <div class="hub-actions">
-                <a href="https://ig.me/m/hubluxoraa" target="_blank" class="hub-ig-button" aria-label="Contact VIP Styling & Orders via Instagram DM">
-                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
-                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                    </svg>
-                    <span class="hub-ig-text">VIP Orders DM</span>
-                </a>
-            </div>
+            <a href="${OH_IG}" target="_blank" rel="noopener" class="oh-dm" aria-label="Order by Instagram DM">
+                ${OH_IG_ICON}<span>DM to Order</span>
+            </a>
         </div>
 
-        <div class="hub-mobile-menu" aria-hidden="true">
-            <nav class="hub-mobile-nav">
-                <a href="new-in.html" class="hub-mobile-link hub-highlight">The Resort Edit</a>
-                <a href="bags.html" class="hub-mobile-link">Designer Bags</a>
-                <a href="shoes.html" class="hub-mobile-link">Luxe Footwear</a>
-                <a href="watches.html" class="hub-mobile-link">Timepieces</a>
-                <a href="discover.html" class="hub-mobile-link">Style Guides</a>
-                <a href="blog.html" class="hub-mobile-link">Journal</a>
-                <a href="sale.html" class="hub-mobile-link hub-sale">Private Archive</a>
+        <div class="oh-drawer" id="oh-drawer" aria-hidden="true">
+            <nav aria-label="Mobile">
+                ${OH_LINKS.map(([h, t, c]) => `<a href="${h}" class="oh-dlink ${c || ""}">${t}</a>`).join("")}
             </nav>
-            <div class="hub-mobile-footer">
-                <a href="https://ig.me/m/hubluxoraa" class="hub-mobile-ig-btn">DM FOR VIP ORDERS</a>
+            <div class="oh-dfoot">
+                <div class="oh-cities">We deliver to <a href="oakland.html">Oakland</a> &middot; <a href="bay-area.html">Bay Area</a> &middot; <a href="riverside.html">Riverside</a></div>
+                <a href="${OH_IG}" target="_blank" rel="noopener" class="oh-dm oh-dm-lg">${OH_IG_ICON}<span>DM @hubluxoraa</span></a>
             </div>
         </div>
     </header>
 
     <style>
-        /* --- CSS Variables for the "It-Girl" Vibe --- */
-        :root {
-            --hub-black: #000000;
-            --hub-white: #FFFFFF;
-            --hub-accent-pink: #FF0055;
-            --hub-gray: #F4F4F4;
-            
-            --font-brand: 'Anton', sans-serif;
-            --font-ui: 'Inter', sans-serif;
-        }
+        :root { --oh-ink:#0B0B0B; --oh-gold:#C9A45C; --oh-gold-2:#D9B66A; --oh-line:#ECE8E1; --oh-cream:#FAF8F4; }
+        body { padding-top: 112px; margin: 0; }
 
-        .hub-global-header {
-            width: 100%;
-            background: var(--hub-white);
-            position: fixed; /* Changed to fixed for smart scroll */
-            top: 0;
-            left: 0;
-            z-index: 1000;
-            border-bottom: 2px solid var(--hub-black);
-            transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
-        }
+        .oh-header { position: fixed; inset: 0 0 auto 0; z-index: 1000; background: #fff;
+            transition: transform .4s cubic-bezier(.16,1,.3,1), box-shadow .3s ease; }
+        .oh-header.is-scrolled { box-shadow: 0 6px 24px rgba(0,0,0,.06); }
 
-        /* Pad the body so content doesn't hide behind the fixed header */
-        body {
-            padding-top: 110px; 
-            margin: 0;
-        }
+        /* Announcement bar */
+        .oh-topbar { position: relative; height: 36px; background: var(--oh-ink); overflow: hidden; }
+        .oh-msg { position: absolute; inset: 0; margin: 0; display: flex; align-items: center; justify-content: center;
+            font: 500 .72rem/1 'Inter', sans-serif; letter-spacing: .18em; text-transform: uppercase; color: #EDE6D8;
+            opacity: 0; transform: translateY(6px); transition: opacity .5s ease, transform .5s ease; white-space: nowrap; padding: 0 12px; }
+        .oh-msg.is-on { opacity: 1; transform: none; }
+        .oh-msg a { color: var(--oh-gold-2); text-decoration: none; margin: 0 .4em; }
 
-        /* --- High-Energy Marquee --- */
-        .hub-marquee-container {
-            background-color: var(--hub-accent-pink);
-            color: var(--hub-white);
-            overflow: hidden;
-            white-space: nowrap;
-            padding: 8px 0;
-            font-family: var(--font-ui);
-            font-weight: 700;
-            font-size: 0.8rem;
-            letter-spacing: 1px;
-        }
+        /* Main bar */
+        .oh-bar { max-width: 1400px; margin: 0 auto; height: 76px; padding: 0 4%;
+            display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 32px;
+            border-bottom: 1px solid var(--oh-line); }
+        .oh-brand { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: var(--oh-ink); white-space: nowrap; }
+        .oh-mark { width: 38px; height: 38px; flex: none; }
+        .oh-word { font: 600 1.3rem/1 'Playfair Display', Georgia, serif; letter-spacing: .16em; }
 
-        .hub-marquee {
-            display: inline-block;
-            animation: marquee-scroll 15s linear infinite;
-        }
+        .oh-nav ul { display: flex; justify-content: center; gap: 30px; list-style: none; margin: 0; padding: 0; }
+        .oh-link { position: relative; display: inline-block; padding: 8px 0; white-space: nowrap; text-decoration: none;
+            font: 600 .76rem/1 'Inter', sans-serif; letter-spacing: .16em; text-transform: uppercase; color: var(--oh-ink); transition: color .25s ease; }
+        .oh-link::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1.5px; background: var(--oh-gold);
+            transform: scaleX(0); transform-origin: left; transition: transform .3s cubic-bezier(.19,1,.22,1); }
+        .oh-link:hover, .oh-link.is-active { color: #8A6D33; }
+        .oh-link:hover::after, .oh-link.is-active::after { transform: scaleX(1); }
+        .oh-sale { color: #A4161A; }
 
-        .hub-marquee span { margin-right: 40px; }
+        .oh-dm { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; text-decoration: none;
+            padding: 11px 20px; border-radius: 999px; background: var(--oh-ink); color: #fff;
+            font: 600 .74rem/1 'Inter', sans-serif; letter-spacing: .14em; text-transform: uppercase;
+            transition: background .25s ease, color .25s ease, transform .2s ease; }
+        .oh-dm:hover { background: var(--oh-gold); color: var(--oh-ink); transform: translateY(-1px); }
 
-        @keyframes marquee-scroll {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-        }
+        /* Mobile */
+        .oh-toggle { display: none; width: 40px; height: 40px; padding: 0; border: 0; background: none; cursor: pointer;
+            flex-direction: column; align-items: center; justify-content: center; gap: 6px; }
+        .oh-toggle span { display: block; width: 22px; height: 1.5px; background: var(--oh-ink); transition: transform .3s ease, opacity .3s ease; }
+        .oh-toggle[aria-expanded="true"] span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+        .oh-toggle[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
+        .oh-toggle[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
 
-        /* --- Navigation Layout --- */
-        .hub-nav-wrapper {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0 4%;
-            height: 75px;
-            max-width: 1400px;
-            margin: 0 auto;
-        }
+        .oh-drawer { position: fixed; top: 112px; left: 0; right: 0; bottom: 0; background: var(--oh-cream);
+            padding: 32px 8% 40px; display: flex; flex-direction: column; justify-content: space-between;
+            transform: translateX(-100%); transition: transform .4s cubic-bezier(.19,1,.22,1); overflow-y: auto; }
+        .oh-drawer.is-open { transform: none; }
+        .oh-drawer nav { display: flex; flex-direction: column; }
+        .oh-dlink { font: 600 1.7rem/1.2 'Playfair Display', Georgia, serif; color: var(--oh-ink); text-decoration: none;
+            padding: 14px 0; border-bottom: 1px solid var(--oh-line); }
+        .oh-dlink.oh-sale { color: #A4161A; }
+        .oh-dfoot { display: flex; flex-direction: column; gap: 18px; margin-top: 28px;
+            font: 500 .8rem/1.6 'Inter', sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #666; }
+        .oh-dfoot a:not(.oh-dm) { color: #666; text-decoration: none; }
+        .oh-dm-lg { justify-content: center; padding: 16px 24px; font-size: .8rem; }
 
-        /* --- Bold Typography Brand --- */
-        .hub-brand {
-            font-family: var(--font-brand);
-            font-size: 2.2rem;
-            color: var(--hub-black);
-            text-decoration: none;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-            transition: transform 0.2s ease;
+        @media (max-width: 1180px) { .oh-nav ul { gap: 20px; } .oh-link { letter-spacing: .12em; } }
+        @media (max-width: 1024px) {
+            .oh-bar { grid-template-columns: 40px 1fr 40px; gap: 12px; }
+            .oh-toggle { display: flex; }
+            .oh-nav { display: none; }
+            .oh-brand { justify-self: center; }
+            .oh-bar > .oh-dm { padding: 0; width: 40px; height: 40px; justify-content: center; background: none; color: var(--oh-ink); }
+            .oh-bar > .oh-dm span { display: none; }
         }
-        .hub-brand:hover { transform: scale(1.02); }
-
-        /* --- Desktop Navigation --- */
-        .hub-desktop-nav { display: flex; }
-        .hub-nav-list { display: flex; gap: 30px; list-style: none; margin: 0; padding: 0; }
-        .hub-nav-link {
-            font-family: var(--font-ui);
-            font-size: 0.95rem;
-            font-weight: 600;
-            color: var(--hub-black);
-            text-decoration: none;
-            text-transform: uppercase;
-            position: relative;
-            transition: color 0.3s ease;
-        }
-        
-        .hub-nav-link::after {
-            content: ''; position: absolute; width: 100%; height: 3px;
-            background-color: var(--hub-black); bottom: -6px; left: 0;
-            transform: scaleX(0); transform-origin: right;
-            transition: transform 0.3s cubic-bezier(0.19, 1, 0.22, 1);
-        }
-        .hub-nav-link:hover::after { transform: scaleX(1); transform-origin: left; }
-
-        .hub-highlight { color: var(--hub-accent-pink); }
-        .hub-highlight::after { background-color: var(--hub-accent-pink); }
-        .hub-sale { color: red; font-weight: 700; }
-        .hub-sale::after { background-color: red; }
-
-        /* --- Instagram Action Button --- */
-        .hub-ig-button {
-            display: flex; align-items: center; gap: 8px;
-            background-color: var(--hub-black); color: var(--hub-white);
-            padding: 10px 20px; border-radius: 30px; text-decoration: none;
-            font-family: var(--font-ui); font-weight: 700; font-size: 0.85rem;
-            text-transform: uppercase; transition: background-color 0.3s ease, transform 0.2s ease;
-        }
-        .hub-ig-button:hover { background-color: var(--hub-accent-pink); transform: translateY(-2px); }
-
-        /* --- Mobile Elements --- */
-        .hub-mobile-toggle {
-            display: none; background: transparent; border: none;
-            cursor: pointer; flex-direction: column; gap: 5px; z-index: 1002;
-        }
-        .hub-bar {
-            width: 25px; height: 3px; background-color: var(--hub-black);
-            transition: 0.3s ease;
-        }
-
-        .hub-mobile-menu {
-            position: fixed; top: 0; left: 0; width: 100%; height: 100vh;
-            background-color: var(--hub-white); z-index: 1001;
-            display: flex; flex-direction: column; justify-content: center;
-            padding: 40px; transform: translateX(-100%);
-            transition: transform 0.4s cubic-bezier(0.19, 1, 0.22, 1);
-        }
-        .hub-mobile-menu.is-active { transform: translateX(0); }
-        .hub-mobile-nav { display: flex; flex-direction: column; gap: 25px; text-align: left; }
-        .hub-mobile-link {
-            font-family: var(--font-brand); font-size: 2.5rem;
-            color: var(--hub-black); text-decoration: none; text-transform: uppercase;
-        }
-        .hub-mobile-footer { margin-top: 40px; }
-        .hub-mobile-ig-btn {
-            display: inline-block; background-color: var(--hub-accent-pink);
-            color: var(--hub-white); padding: 15px 30px; font-family: var(--font-ui);
-            font-weight: 700; text-decoration: none; border-radius: 30px; text-transform: uppercase;
-        }
-
-        /* --- Responsive Breakpoints --- */
-        @media (max-width: 992px) {
-            .hub-desktop-nav, .hub-actions { display: none; }
-            .hub-mobile-toggle { display: flex; }
-            .hub-nav-wrapper { justify-content: space-between; }
-            .hub-brand { position: absolute; left: 50%; transform: translateX(-50%); font-size: 1.8rem; }
-            .hub-brand:hover { transform: translateX(-50%); }
+        @media (max-width: 420px) {
+            .oh-word { font-size: 1.05rem; letter-spacing: .12em; }
+            .oh-mark { width: 32px; height: 32px; }
+            .oh-msg { font-size: .62rem; letter-spacing: .12em; }
         }
     </style>
 `;
 
-// 2. Inject the HTML into your placeholder
 document.getElementById("header-placeholder").innerHTML = headerHTML;
 
-// 3. Initialize the Interactive Logic (Mobile Menu & Smart Scroll)
-(function initHubHeader() {
-    const header = document.querySelector('.hub-global-header');
-    const toggle = document.querySelector('.hub-mobile-toggle');
-    const menu = document.querySelector('.hub-mobile-menu');
-    const bars = document.querySelectorAll('.hub-bar');
-    let isMenuOpen = false;
+(function initOmegaHeader() {
+    const header = document.querySelector(".oh-header");
+    const toggle = document.querySelector(".oh-toggle");
+    const drawer = document.getElementById("oh-drawer");
+    let open = false;
 
-    // Mobile Menu Toggle Logic
-    if (toggle) {
-        toggle.addEventListener('click', () => {
-            isMenuOpen = !isMenuOpen;
-            toggle.setAttribute('aria-expanded', isMenuOpen);
-            
-            if (isMenuOpen) {
-                menu.classList.add('is-active');
-                // Animate hamburger to X
-                bars[0].style.transform = 'translateY(8px) rotate(45deg)';
-                bars[1].style.opacity = '0';
-                bars[2].style.transform = 'translateY(-8px) rotate(-45deg)';
-                document.body.style.overflow = 'hidden';
-            } else {
-                menu.classList.remove('is-active');
-                // Reset hamburger
-                bars[0].style.transform = 'none';
-                bars[1].style.opacity = '1';
-                bars[2].style.transform = 'none';
-                document.body.style.overflow = '';
-            }
-        });
+    // Mark the current page in the menu
+    const here = (location.pathname.split("/").pop() || "index.html").toLowerCase();
+    document.querySelectorAll(".oh-link, .oh-dlink").forEach(a => {
+        const h = a.getAttribute("href").toLowerCase();
+        if (h === here || (here.startsWith("blog") && h === "blog.html")) {
+            a.classList.add("is-active");
+            a.setAttribute("aria-current", "page");
+        }
+    });
+
+    // Rotating announcement messages
+    const msgs = document.querySelectorAll(".oh-msg");
+    let i = 0;
+    if (msgs.length > 1 && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        setInterval(() => {
+            msgs[i].classList.remove("is-on");
+            i = (i + 1) % msgs.length;
+            msgs[i].classList.add("is-on");
+        }, 4000);
     }
 
-    // Smart Sticky Header Logic (Hides when scrolling down, shows when scrolling up)
-    if (header) {
-        let lastScroll = 0;
-        window.addEventListener('scroll', () => {
-            const currentScroll = window.pageYOffset;
-            
-            // Do not hide header if mobile menu is open
-            if (isMenuOpen) return;
-
-            if (currentScroll <= 0) {
-                header.style.transform = 'translateY(0)';
-            } else if (currentScroll > lastScroll && currentScroll > 50) {
-                // Scrolling down
-                header.style.transform = 'translateY(-100%)';
-            } else if (currentScroll < lastScroll) {
-                // Scrolling up
-                header.style.transform = 'translateY(0)';
-            }
-            lastScroll = currentScroll;
-        });
+    // Mobile drawer
+    function setOpen(v) {
+        open = v;
+        toggle.setAttribute("aria-expanded", v);
+        toggle.setAttribute("aria-label", v ? "Close menu" : "Open menu");
+        drawer.classList.toggle("is-open", v);
+        drawer.setAttribute("aria-hidden", !v);
+        document.body.style.overflow = v ? "hidden" : "";
     }
+    toggle.addEventListener("click", () => setOpen(!open));
+    document.addEventListener("keydown", e => { if (e.key === "Escape" && open) setOpen(false); });
+    window.addEventListener("resize", () => { if (open && innerWidth > 1024) setOpen(false); });
+
+    // Hide on scroll down, show on scroll up
+    let last = 0;
+    window.addEventListener("scroll", () => {
+        const y = window.pageYOffset;
+        header.classList.toggle("is-scrolled", y > 10);
+        if (open) return;
+        if (y <= 0 || y < last) header.style.transform = "translateY(0)";
+        else if (y > last && y > 120) header.style.transform = "translateY(-100%)";
+        last = y;
+    }, { passive: true });
 })();

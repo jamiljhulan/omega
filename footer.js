@@ -2,7 +2,7 @@
 const footerHTML = `
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 
     <footer class="hub-global-footer" itemscope itemtype="https://schema.org/WPFooter">
 
@@ -24,7 +24,7 @@ const footerHTML = `
         
         <div class="hub-footer-banner">
             <div class="hub-footer-banner-content">
-                <h2 class="hub-banner-title">EFFORTLESS LUXURY. <span class="hub-text-pink">SECURE IT VIA VIP DM.</span></h2>
+                <h2 class="hub-banner-title">Effortless style. <span class="hub-text-pink">Order by DM.</span></h2>
                 <p class="hub-banner-sub">Skip the waitlist. Contact our styling concierge via Instagram DM for private orders, Miami and LA exclusive drops, and white-glove service.</p>
                 <a href="https://ig.me/m/hubluxoraa" target="_blank" class="hub-banner-btn" aria-label="DM our VIP styling concierge on Instagram">
                     <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -41,15 +41,15 @@ const footerHTML = `
             <div class="hub-footer-grid">
                 
                 <div class="hub-footer-col hub-col-brand">
-                    <a href="/index.html" class="hub-footer-logo" aria-label="Omega Hub - Luxury Fashion and Resort Wear">OMEGA HUB</a>
+                    <a href="/index.html" class="hub-footer-logo" aria-label="Omega Hub home"><svg viewBox="0 0 100 100" width="40" height="40" aria-hidden="true" style="vertical-align:middle;margin-right:12px"><rect width="100" height="100" rx="22" fill="#1A1A1A"/><circle cx="50" cy="50" r="38" fill="none" stroke="#C9A45C" stroke-width="1.6" opacity=".55"/><path d="M31 72h12c-9.5-4.6-15-13.4-15-23.6C28 35.6 37.8 26 50 26s22 9.6 22 22.4c0 10.2-5.5 19-15 23.6h12" fill="none" stroke="#D9B66A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>OMEGA HUB</a>
                     <p class="hub-footer-bio">Omega Hub is the premier online destination curating the ultimate aesthetic for the coastal elite. Delivering premium designer bags, resort wear, and statement accessories directly to women in California, Florida, and across the US.</p>
-                    <p class="hub-trust-badge">🇺🇸 COMPLIMENTARY VIP SHIPPING TO CA & FL</p>
+                    <p class="hub-trust-badge">Complimentary expedited shipping across California</p>
                 </div>
 
                 <div class="hub-footer-col">
                     <h3 class="hub-footer-heading">Shop The Look</h3>
                     <ul class="hub-footer-links">
-                        <li><a href="new-in.html">The Resort Edit 🌴</a></li>
+                        <li><a href="new-in.html">New In</a></li>
                         <li><a href="bags.html">Designer Handbags</a></li>
                         <li><a href="shoes.html">Luxe Footwear</a></li>
                         <li><a href="watches.html">Fine Timepieces</a></li>
@@ -108,18 +108,18 @@ const footerHTML = `
         .hub-newsletter-form { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
         .hub-newsletter-form input[type=email] { flex:1 1 260px; padding:15px 16px; border:1px solid #CFC6BA; font-size:1rem; background:#fff; }
         .hub-newsletter-form button { padding:15px 30px; background:#0A0A0A; color:#fff; border:0; letter-spacing:2px; text-transform:uppercase; font-size:.85rem; cursor:pointer; }
-        .hub-newsletter-form button:hover { background:#FF0055; }
+        .hub-newsletter-form button:hover { background:#C9A45C; color:#0B0B0B; }
         .hub-newsletter-msg { color:#0A0A0A; margin-top:15px; font-weight:600; }
 
         /* --- CSS Variables --- */
         :root {
             --hub-black: #000000;
             --hub-white: #FFFFFF;
-            --hub-accent-pink: #FF0055; 
+            --hub-accent-pink: #C9A45C;
             --hub-gray-dark: #111111;
             --hub-text-muted: #A0A0A0;
             
-            --font-brand: 'Anton', sans-serif;
+            --font-brand: 'Playfair Display', Georgia, serif;
             --font-ui: 'Inter', sans-serif;
         }
 
@@ -317,6 +317,11 @@ const footerHTML = `
             .hub-footer-bottom-inner { flex-direction: column; gap: 15px; text-align: center; }
             .hub-footer-bio { max-width: 100%; }
         }
+        .hub-banner-title { text-transform: none !important; letter-spacing: 0 !important; font-weight: 600 !important; }
+        .hub-footer-logo { font-size: 1.5rem !important; letter-spacing: .16em !important; display: inline-flex; align-items: center; white-space: nowrap; }
+        .hub-footer-col h3, .hub-footer-col h4, .hub-footer-heading { font-size: 1.05rem !important; letter-spacing: .08em !important; text-transform: none !important; font-weight: 600 !important; }
+        .hub-banner-btn { background-color: #C9A45C !important; color: #0B0B0B !important; }
+        .hub-banner-btn:hover { background-color: #fff !important; }
     </style>
 `;
 
