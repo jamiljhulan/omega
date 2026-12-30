@@ -11,11 +11,11 @@
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest">
     <meta name="theme-color" content="#0B0B0B">
-    <meta name="description" content="Designer-inspired piece from Omega Hub. DM @hubluxoraa to order with video approval before shipping.">
+    <meta name="description" content="Designer piece from Omega Hub. DM @hubluxoraa to order with video approval before shipping.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Omega Hub">
     <meta property="og:title" content="Product Details | Omega Hub">
-    <meta property="og:description" content="Designer-inspired piece from Omega Hub. DM @hubluxoraa to order with video approval before shipping.">
+    <meta property="og:description" content="Designer piece from Omega Hub. DM @hubluxoraa to order with video approval before shipping.">
     <meta property="og:url" content="https://omegafashion.online/product.html">
     <meta property="og:image" content="https://omegafashion.online/images/og-image.jpg">
     <meta name="twitter:card" content="summary_large_image">
@@ -208,7 +208,7 @@
     <div class="pdp-container">
         <!-- Left: Dynamic Image -->
         <div class="pdp-image-col">
-            <img id="pdp-image" src="" alt="Designer-inspired piece by Omega Hub" loading="eager">
+            <img id="pdp-image" src="" alt="Designer piece by Omega Hub" loading="eager">
         </div>
         
         <!-- Right: Dynamic Info & SEO Block -->
@@ -258,8 +258,8 @@
     <div id="footer-placeholder"></div>
 
     <!-- External JS Files -->
-    <script src="header.js?v=20261230b"></script>
-    <script src="footer.js?v=20261230b"></script>
+    <script src="header.js?v=20261230c"></script>
+    <script src="footer.js?v=20261230c"></script>
 
     <!-- Dynamic Rendering Logic -->
     <script>
@@ -270,7 +270,7 @@
             const productId = urlParams.get('id') || 'Exclusive';
             const price = urlParams.get('price') || 'TBD';
             const imgPath = urlParams.get('img') || '';
-            const brand = urlParams.get('brand') || 'Designer';
+            const brand = 'Luxury';
             const category = urlParams.get('cat') || 'Piece';
 
             // 2. Populate basic UI elements
@@ -283,19 +283,19 @@
             const imgElement = document.getElementById('pdp-image');
             if(imgPath) {
                 imgElement.src = imgPath;
-                imgElement.alt = `Omega Hub designer-inspired ${category}`;
+                imgElement.alt = `Omega Hub designer ${category}`;
             }
 
             // 4. Generate the AEO/SEO Content Block dynamically
             const aeoContent = `
                 <div class="aeo-question">Is this ${category} open to offers?</div>
-                <p class="aeo-answer">Yes. Discover effortless style with this designer-inspired <strong>${category}</strong>. Curated for women across California, from Los Angeles to the Bay Area,, this piece represents the pinnacle of high-end resort style. As part of the Omega Hub Private Archive, we guarantee premium quality and warmly welcome private negotiations. The listed Independence Day price is <strong>$${price}</strong>, but we invite you to DM our concierge with your offer to secure this exclusive ${brand} piece.</p>
+                <p class="aeo-answer">Yes. Discover effortless style with this luxury designer <strong>${category}</strong> from Omega Hub. Curated for women across California, from Los Angeles to the Bay Area,, this piece represents the pinnacle of high-end resort style. As part of the Omega Hub Private Archive, we guarantee premium quality and warmly welcome private negotiations. The listed Independence Day price is <strong>$${price}</strong>, but we invite you to DM our concierge with your offer to secure this exclusive ${brand} piece.</p>
             `;
             document.getElementById('pdp-description').innerHTML = aeoContent;
 
             // 5. Build the Pre-filled Instagram DM Link
             const dmLink = document.getElementById('dm-link');
-            const message = `Hi VIP Concierge! I'd like to negotiate an offer for the ${brand} ${category} (Vault Piece #${productId}). The listed price is $${price}, but my offer is: ____. Image: ${imgPath}`;
+            const message = `Hi! I'm interested in the ${brand} ${category} (Piece #${productId}). The listed price is $${price}, but my offer is: ____. Image: ${imgPath}`;
             dmLink.href = `https://ig.me/m/hubluxoraa?text=${encodeURIComponent(message)}`;
             
             // 6. Update Page Title for Tabs

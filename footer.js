@@ -42,7 +42,7 @@ const footerHTML = `
                 
                 <div class="hub-footer-col hub-col-brand">
                     <a href="/index.html" class="hub-footer-logo" aria-label="Omega Hub home"><svg viewBox="0 0 100 100" width="40" height="40" aria-hidden="true" style="vertical-align:middle;margin-right:12px"><rect width="100" height="100" rx="22" fill="#1A1A1A"/><circle cx="50" cy="50" r="38" fill="none" stroke="#C9A45C" stroke-width="1.6" opacity=".55"/><path d="M31 72h12c-9.5-4.6-15-13.4-15-23.6C28 35.6 37.8 26 50 26s22 9.6 22 22.4c0 10.2-5.5 19-15 23.6h12" fill="none" stroke="#D9B66A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>OMEGA HUB</a>
-                    <p class="hub-footer-bio">Omega Hub is the premier online destination curating the ultimate aesthetic for the coastal elite. Delivering premium designer bags, resort wear, and statement accessories directly to women across California, from Los Angeles, San Diego and Orange County to San Francisco, San Jose and Sacramento, and across the US.</p>
+                    <p class="hub-footer-bio">Omega Hub is the premier online destination curating the ultimate aesthetic for the coastal elite. Delivering premium designer bags, resort wear, and statement accessories directly to customers across California, from Los Angeles, Beverly Hills, San Diego and Orange County to San Francisco and Sacramento, and to every US state, including Las Vegas, Phoenix and Seattle.</p>
                     <p class="hub-trust-badge">Complimentary expedited shipping across California</p>
                 </div>
 
@@ -79,7 +79,9 @@ const footerHTML = `
                         <li><a href="oakland.html">Oakland, CA</a></li>
                         <li><a href="bay-area.html">San Francisco Bay Area</a></li>
                         <li><a href="riverside.html">Riverside, CA</a></li>
-                        <li><a href="contact.html">Los Angeles, San Diego &amp; all of California</a></li>
+                        <li><a href="contact.html">Los Angeles, Beverly Hills &amp; San Diego</a></li>
+                        <li><a href="contact.html">Orange County &amp; San Francisco</a></li>
+                        <li><a href="contact.html">Las Vegas, Phoenix, Seattle &amp; all USA</a></li>
                         <li><a href="blog.html">Style Journal</a></li>
                     </ul>
                 </div>
@@ -98,7 +100,7 @@ const footerHTML = `
 
         <div class="hub-footer-bottom">
             <div class="hub-footer-bottom-inner">
-                <p class="hub-copyright">&copy; <span id="hub-year"></span> Omega Hub Online. All Rights Reserved. Omega Hub sells designer-inspired pieces and is not affiliated with any designer brand.</p>
+                <p class="hub-copyright">&copy; <span id="hub-year"></span> Omega Hub Online. All Rights Reserved. Omega Hub is an independent fashion label and is not affiliated with any other designer brand.</p>
                 <div class="hub-legal-links">
                     <a href="privacy-policy.html">Privacy Policy</a>
                     <a href="terms-of-service.html">Terms of Service</a>

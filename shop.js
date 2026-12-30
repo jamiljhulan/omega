@@ -106,7 +106,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 
                 // Extract data from the clicked card
                 const imgSrc = card.querySelector('img').src;
-                const imgAlt = (card.querySelector('img').getAttribute('alt') || 'Designer-inspired piece by Omega Hub').replace(/"/g, '&quot;');
+                const imgAlt = (card.querySelector('img').getAttribute('alt') || 'Designer piece by Omega Hub').replace(/"/g, '&quot;');
                 const title = card.querySelector('.shop-card-title').textContent;
                 const desc = card.querySelector('.shop-card-desc').textContent;
                 const originalPrice = card.querySelector('.price-original') ? card.querySelector('.price-original').textContent : '';

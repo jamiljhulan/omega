@@ -3,19 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>New Arrivals: Bags, Shoes &amp; Watches | Omega Hub California</title>
+    <title>New Arrivals: Luxury Designer Bags, Shoes &amp; Watches | Omega Hub</title>
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/images/favicon-32.png" sizes="32x32" type="image/png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <link rel="manifest" href="/site.webmanifest">
     <meta name="theme-color" content="#0B0B0B">
-    <meta name="description" content="The latest designer-inspired handbags, shoes and watches at Omega Hub, with video approval before shipping to Oakland, the Bay Area, Riverside and all of California.">
+    <meta name="description" content="The latest luxury designer handbags, designer shoes and luxury watches at Omega Hub, with an HD video before shipping to Los Angeles, San Francisco and across the USA.">
     <link rel="canonical" href="https://omegafashion.online/new-in.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Omega Hub">
-    <meta property="og:title" content="New Arrivals: Bags, Shoes &amp; Watches | Omega Hub California">
-    <meta property="og:description" content="The latest designer-inspired handbags, shoes and watches at Omega Hub, with video approval before shipping to Oakland, the Bay Area, Riverside and all of California.">
+    <meta property="og:title" content="New Arrivals: Luxury Designer Bags, Shoes &amp; Watches | Omega Hub">
+    <meta property="og:description" content="The latest luxury designer handbags, designer shoes and luxury watches at Omega Hub, with an HD video before shipping to Los Angeles, San Francisco and across the USA.">
     <meta property="og:url" content="https://omegafashion.online/new-in.html">
     <meta property="og:image" content="https://omegafashion.online/images/og-image.jpg">
     <meta name="twitter:card" content="summary_large_image">
@@ -158,11 +158,11 @@
 
     <!-- Hero Section -->
     <section class="new-in-hero">
-        <img src="images/BAGS/Fendi/Bag-Fendi-73.jpg" alt="New designer-inspired handbags and accessories at Omega Hub">
+        <img src="images/BAGS/Fendi/Bag-Fendi-73.jpg" alt="New luxury designer handbags and accessories at Omega Hub">
         <div class="hero-content">
             <span class="hero-tag">Just Arrived</span>
             <h1 class="hero-title">New Arrivals</h1>
-            <p class="hero-subtitle">The latest designer-inspired bags, shoes, watches and accessories, delivered to Los Angeles, the Bay Area, Riverside and all of California.</p>
+            <p class="hero-subtitle">The latest luxury designer bags, shoes, watches and accessories, delivered to Los Angeles, the Bay Area, Riverside and all of California.</p>
         </div>
     </section>
 
@@ -182,8 +182,8 @@
 
     <div id="footer-placeholder"></div>
 
-    <script src="header.js?v=20261230b"></script>
-    <script src="footer.js?v=20261230b"></script>
+    <script src="header.js?v=20261230c"></script>
+    <script src="footer.js?v=20261230c"></script>
 
     <script>
         document.addEventListener("DOMContentLoaded", () => {
@@ -1219,11 +1219,11 @@ images/WATCHES/Cartier/Watches-cartier14.jpg
                     const pathParts = imageSrc.split('/');
                     
                     let categoryRaw = "Luxury Item";
-                    let brandRaw = "Private Archive";
+                    let brandRaw = "Omega Hub";
                     
                     if(pathParts.length >= 3) {
                         categoryRaw = pathParts[1].replace(/-/g, ' '); 
-                        brandRaw = pathParts[2].replace(/-/g, ' ');
+                        /* brand label fixed to Omega Hub */
                     }
 
                     const originalPrice = Math.floor(Math.random() * (1200 - 400 + 1)) + 400;
@@ -1234,7 +1234,8 @@ images/WATCHES/Cartier/Watches-cartier14.jpg
                         ? '<span class="shop-badge badge-exclusive">JUST IN</span>' 
                         : '<span class="shop-badge">40% OFF</span>';
                     
-                    const altText = `Omega Hub designer-inspired ${categoryRaw}`;
+                    const catLabel = categoryRaw.charAt(0).toUpperCase() + categoryRaw.slice(1).toLowerCase();
+                    const altText = `Luxury ${catLabel.toLowerCase()} by Omega Hub`;
                     
                     // Build the URL to product.html
                     const productUrl = `product.html?id=${globalIndex + 1}&price=${salePrice}&cat=${encodeURIComponent(categoryRaw)}&brand=${encodeURIComponent(brandRaw)}&img=${encodeURIComponent(imageSrc)}`;
@@ -1243,13 +1244,13 @@ images/WATCHES/Cartier/Watches-cartier14.jpg
                         <div class="shop-card">
                             <a href="${productUrl}" class="shop-card-image">
                                 ${badgeText}
-                                <img src="${imageSrc}" alt="Designer-inspired ${categoryRaw.toLowerCase()} by Omega Hub" loading="lazy">
+                                <img src="${imageSrc}" alt="New luxury ${catLabel.toLowerCase()}, Style ${globalIndex + 1}, by Omega Hub" loading="lazy">
                             </a>
                             <div class="shop-card-content">
                                 <span class="shop-card-brand">${brandRaw}</span>
                                 
                                 <a href="${productUrl}" class="shop-card-title-link">
-                                    <h3 class="shop-card-title">${brandRaw} ${categoryRaw}</h3>
+                                    <h3 class="shop-card-title">New Luxury ${catLabel}, Style ${globalIndex + 1}</h3>
                                 </a>
                                 
                                 <div class="price-wrapper">
@@ -1258,7 +1259,7 @@ images/WATCHES/Cartier/Watches-cartier14.jpg
                                 </div>
                                 <p class="negotiation-text">Open to Private Offers</p>
 
-                                <a href="https://ig.me/m/hubluxoraa?text=${encodeURIComponent(`Hi VIP Concierge! I'd like to negotiate a Halloween offer for the ${brandRaw}${categoryRaw} (Vault Piece #${globalIndex + 1}). The listed price is$${salePrice}, but my offer is: ____. Image: ${imageSrc}`)}" target="_blank" class="btn-dm">DM TO NEGOTIATE</a>
+                                <a href="https://ig.me/m/hubluxoraa?text=${encodeURIComponent(`Hi! I'm interested in New ${catLabel}, Style ${globalIndex + 1}. The listed price is$${salePrice}, but my offer is: ____. Image: ${imageSrc}`)}" target="_blank" class="btn-dm">DM TO NEGOTIATE</a>
                             </div>
                         </div>
                     `;
